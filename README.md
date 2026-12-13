@@ -1,51 +1,95 @@
-# 🛍️ Myntra Clone - HTML & CSS
+# 🛍️ Myntra Clone – Frontend E-Commerce Website
 
-This project is a **frontend clone of the Myntra fashion e-commerce website**, built using **pure HTML and CSS**.  
-It focuses on **UI design, layout structure, and styling**, replicating the look and feel of a real fashion store.
+### A Fashion Shopping Website UI Built with HTML & CSS
+
+Myntra Clone is a frontend project inspired by the Myntra fashion e-commerce platform. It recreates the visual layout and shopping interface of an online fashion store using HTML and CSS.
+
+The project focuses on frontend development concepts, page structure, styling, layout design and recreating a familiar e-commerce user interface.
 
 ---
 
 ## ✨ Features
 
-- Responsive homepage layout inspired by **Myntra**
-- **Navigation bar**, **banners**, and **product grid**
-- Organized **sections for Men, Women, and Accessories** (if added)
-- Clean and reusable CSS classes
+- **Navigation Bar:** E-commerce style navigation layout.
+- **Fashion Store Interface:** Design inspired by an online fashion shopping platform.
+- **Product Presentation:** Product and fashion image layouts.
+- **Custom Styling:** CSS-based styling and page layout.
+- **Image Assets:** Organized image resources for the website.
+
+*Only retain features that are actually implemented in your project.*
 
 ---
 
-## 📂 Project Structure
+## 🛠️ Technology Stack
 
-|-- index.html
-|-- index.css
-|-- /images
-
-
----
-
-## 🚀 How to Run
-
-Simply open the `index.html` file in any browser:
-
+| Technology | Purpose |
+|---|---|
+| HTML5 | Webpage structure |
+| CSS3 | Styling and layout |
+| Images | Product and visual assets |
 
 ---
 
-## 📌 Future Improvements (Optional)
+## 📁 Project Structure
 
-Here are some ideas you can work on later:
-
-- Add **JavaScript** for interactive features (like add-to-cart, sliders, filters)
-- Create **multiple pages** (Product Details, Login, Cart, etc.)
-- Make it **fully responsive** using media queries
-
----
-
-## ⭐ Show Some Love
-
-If you like this project, please **star the repository** and share your feedback!  
-Feel free to fork and improve it!
+```text
+myntra-clone/
+│
+├── images/
+│
+├── index.html
+├── index.css
+└── README.md
+```
 
 ---
 
-**👨‍💻 Built with:**  
-`HTML` • `CSS`  
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Kirti-Kadu/myntra-clone.git
+```
+
+### 2. Open the Project
+
+```bash
+cd myntra-clone
+```
+
+### 3. Run the Application
+
+Open `index.html` in your browser.
+
+You can also use the Live Server extension in Visual Studio Code for local development.
+
+---
+
+## 🎯 Project Objective
+
+The objective of this project is to practice HTML and CSS by recreating the interface of a popular fashion e-commerce website.
+
+It provides hands-on experience with webpage structuring, styling, image organization and frontend UI development.
+
+---
+
+## 🔮 Future Improvements
+
+- Add JavaScript-based interactivity.
+- Implement product search and filtering.
+- Add shopping cart functionality.
+- Improve responsive design for different screen sizes.
+- Develop product detail pages.
+
+---
+
+## 👩‍💻 Developed By
+
+**Kirti Kadu**
+
+GitHub: [Kirti-Kadu](https://github.com/Kirti-Kadu)
+
+---
+
+*This is an educational frontend clone project and is not affiliated with or endorsed by Myntra.*
